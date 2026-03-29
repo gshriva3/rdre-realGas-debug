@@ -1,0 +1,47 @@
+EXE_INC = \
+    -I$(WM_PROJECT_DIR)/src/finiteVolume/lnInclude \
+    -I$(WM_PROJECT_DIR)/src/meshTools/lnInclude \
+    -I$(WM_PROJECT_DIR)/src/transportModels/compressible/lnInclude \
+    -I$(WM_PROJECT_DIR)/src/thermophysicalModels/basic/lnInclude \
+    -I$(WM_PROJECT_DIR)/src/thermophysicalModels/specie/lnInclude \
+    -I$(WM_PROJECT_DIR)/src/thermophysicalModels/reactionThermo/lnInclude \
+    -I$(WM_PROJECT_DIR)/src/thermophysicalModels/chemistryModel/lnInclude \
+    -I$(WM_PROJECT_DIR)/src/combustionModels/lnInclude \
+    -I$(WM_PROJECT_DIR)/src/TurbulenceModels/turbulenceModels/lnInclude \
+    -I$(WM_PROJECT_DIR)/src/TurbulenceModels/compressible/lnInclude \
+    -I$(WM_PROJECT_DIR)/src/ODE/lnInclude \
+    -I$(WM_PROJECT_DIR)/src/sampling/lnInclude \
+    -I$(WM_PROJECT_DIR)/src/dynamicFvMesh/lnInclude \
+    -I$(WM_PROJECT_DIR)/src/dynamicMesh/lnInclude \
+    -I$(WM_PROJECT_DIR)/src/OpenFOAM/lnInclude \
+    -I$(WM_PROJECT_DIR)/src/OSspecific/POSIX/lnInclude \
+    -IfluxSchemes/lnInclude \
+    -I$(HOME)/OpenFOAM/myLibs/realFluidThermophysicalModels-6_SRK_clean/src/thermophysicalModels/basic/lnInclude \
+    -I$(HOME)/OpenFOAM/myLibs/realFluidThermophysicalModels-6_SRK_clean/src/thermophysicalModels/chemistryModel/lnInclude \
+    -I$(HOME)/OpenFOAM/myLibs/realFluidThermophysicalModels-6_SRK_clean/src/thermophysicalModels/reactionThermo/lnInclude \
+    -I$(HOME)/OpenFOAM/myLibs/realFluidThermophysicalModels-6_SRK_clean/src/thermophysicalModels/specie/lnInclude \
+    -I$(HOME)/OpenFOAM/myLibs/realFluidThermophysicalModels-6_SRK_clean/src/TurbulenceModels/turbulenceModels/lnInclude \
+    -I$(HOME)/OpenFOAM/myLibs/realFluidThermophysicalModels-6_SRK_clean/src/TurbulenceModels/compressible/lnInclude
+
+EXE_LIBS = \
+    -L$(HOME)/OpenFOAM/gaura-6/platforms/$(WM_OPTIONS)/lib \
+    -L$(HOME)/OpenFOAM/myLibs/realFluidThermophysicalModels-6_SRK_clean/platforms/$(WM_OPTIONS)/lib \
+    -L$(WM_PROJECT_DIR)/platforms/$(WM_OPTIONS)/lib \
+    -lfiniteVolume \
+    -lmeshTools \
+    -lfvOptions \
+    -lsampling \
+    -ldynamicFvMesh \
+    -ltopoChangerFvMesh \
+    -ldynamicMesh \
+    -lODE \
+    -lfluxSchemes \
+    -lturbulenceModels \
+    -lcompressibleTurbulenceModels \
+    -lreactionThermophysicalModels \
+    -lcombustionModels \
+    -lspecie \
+    -lcompressibleTransportModels \
+    -lfluidThermophysicalModels \
+    -lchemistryModel \
+    -lchemistryModel_DLB

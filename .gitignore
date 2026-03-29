@@ -1,0 +1,14 @@
+# generated case mesh and logs
+cases/*/constant/polyMesh/**
+cases/*/logs/**
+cases/*/log.*
+cases/*/runs/**
+
+# OpenFOAM build/generated files
+**/Make/linux64GccDPInt32Opt/**
+**/lnInclude/**
+
+# local editor and misc
+*~
+*.bak
+*.swp

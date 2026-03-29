@@ -1,0 +1,27 @@
+#!/bin/sh
+cd "${0%/*}" || exit 1
+set -e
+
+# Path to your solver (real gas compatible)
+SOLVER=/home/gaura/OpenFOAM/gaura-6/platforms/linux64GccDPInt32Opt/bin/realGasDetonationFoam
+NP=10  # number of parallel ranks
+
+echo "=== Cleaning old data ==="
+rm -rf processor* postProcessing 0.* [1-9]* log.solver
+
+echo "=== blockMesh ==="
+blockMesh
+
+echo "=== fitTransport ==="
+fitTransport
+
+echo "=== Decomposing mesh for ${NP} subdomains ==="
+decomposePar -force
+
+echo "=== Running ${SOLVER} in parallel (${NP} ranks) ==="
+mpirun -np ${NP} ${SOLVER} -parallel -case . 2>&1 | tee log.solver
+
+echo "=== Reconstructing results ==="
+reconstructPar
+
+echo "Parallel detonation run complete."

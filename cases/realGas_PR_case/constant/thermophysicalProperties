@@ -1,0 +1,57 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  7
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    location    "constant";
+    object      thermophysicalProperties;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+thermoType
+{
+    type            hePsiThermo;
+    mixture         PRchungTakaReactingMixture;
+    transport       chungTaka;
+    thermo          rfJanaf;
+    equationOfState PengRobinson;
+    specie          rfSpecie;
+    energy          sensibleEnthalpy;
+}
+
+specie
+{
+    nMoles          1;
+    molWeight       2.016;
+}
+
+equationOfState
+{
+    equationOfState PengRobinsonGas;
+    Tc              33.0;
+    Pc              1296000;
+    omega           -0.216;
+}
+
+transport
+{
+    As              1.48e-06;
+    Ts              110.4;
+}
+
+inertSpecie N2;
+
+chemistryReader foamChemistryReader;
+
+foamChemistryFile "$FOAM_CASE/constant/chem_Li_2007";
+foamChemistryThermoFile "$FOAM_CASE/constant/therm_Li_2007";
+
+// ************************************************************************* //
+

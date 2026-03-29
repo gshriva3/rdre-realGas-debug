@@ -1,0 +1,366 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website: https://openfoam.org
+    \\  /    A nd           | Version: 6 or 7
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    location    "constant";
+    object      therm_Li_2007;
+}
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+H
+{
+    specie { nMoles 1; molWeight 1.00794; }
+
+    elements
+    {
+        H 1;
+    }
+
+    thermodynamics
+    {
+        Tlow 200;
+        Thigh 6000;
+        Tcommon 1000;
+        highCpCoeffs (2.5 0 0 0 0 25473.66 -0.44668285);
+        lowCpCoeffs  (2.5 0 0 0 0 25473.66 -0.44668285);
+    }
+
+    transport
+    {
+        As 1.0e-06;
+        Ts 72.0;
+    }
+
+    equationOfState PengRobinsonGas;
+
+    dataForRealGas
+    {
+        Vc 0.06495;
+        Tc 33.2;
+        Pc 1300000;
+        omega -0.216;
+        miui 0.0;
+        kappai 0.0;
+        sigmvi 1.98;
+    }
+}
+
+H2
+{
+    specie { nMoles 1; molWeight 2.01588; }
+
+    elements
+    {
+        H 2;
+    }
+
+    thermodynamics
+    {
+        Tlow 200;
+        Thigh 6000;
+        Tcommon 1000;
+        highCpCoeffs (2.93286575 8.26608026e-04 -1.46402364e-07 1.54100414e-11 -6.888048e-16 -813.065581 -1.02432865);
+        lowCpCoeffs  (2.34433112 7.98052075e-03 -1.9478151e-05 2.01572094e-08 -7.37611761e-12 -917.935173 0.683010238);
+    }
+
+    transport
+    {
+        As 2.02e-07;
+        Ts 90.0;
+    }
+
+    equationOfState PengRobinsonGas;
+
+    dataForRealGas
+    {
+        Vc 0.065;
+        Tc 33.0;
+        Pc 1284000;
+        omega -0.216;
+        miui 0.0;
+        kappai 0.0;
+        sigmvi 3.96;
+    }
+}
+
+O
+{
+    specie { nMoles 1; molWeight 15.999; }
+
+    elements
+    {
+        O 1;
+    }
+
+    thermodynamics
+    {
+        Tlow 200;
+        Thigh 6000;
+        Tcommon 1000;
+        highCpCoeffs (2.54363697 -2.73162486e-05 -4.1902952e-09 4.95481845e-12 -4.79553694e-16 29226.012 4.92229457);
+        lowCpCoeffs  (3.1682671 -3.27931884e-03 6.64306396e-06 -6.12806624e-09 2.11265971e-12 29122.2592 2.05193346);
+    }
+
+    transport
+    {
+        As 2.082e-06;
+        Ts 107.4;
+    }
+
+    equationOfState PengRobinsonGas;
+
+    dataForRealGas
+    {
+        Vc 0.073;
+        Tc 105.28;
+        Pc 7088000;
+        omega 0.0;
+        miui 0.0;
+        kappai 0.0;
+        sigmvi 5.48;
+    }
+}
+
+OH
+{
+    specie { nMoles 1; molWeight 17.007; }
+
+    elements
+    {
+        H 1;
+        O 1;
+    }
+
+    thermodynamics
+    {
+        Tlow 200;
+        Thigh 6000;
+        Tcommon 1000;
+        highCpCoeffs (2.83853033 1.10741289e-03 -2.94000209e-07 4.20698729e-11 -2.4228989e-15 3697.80808 5.84494652);
+        lowCpCoeffs  (3.99198424 -2.40106655e-03 4.61664033e-06 -3.87916306e-09 1.36319502e-12 3368.89836 -0.103998477);
+    }
+
+    transport
+    {
+        As 2.0e-06;
+        Ts 84.8;
+    }
+
+    equationOfState PengRobinsonGas;
+
+    dataForRealGas
+    {
+        Vc 0.083;
+        Tc 105.28;
+        Pc 7088000;
+        omega 0.0;
+        miui 0.0;
+        kappai 0.0;
+        sigmvi 7.46;
+    }
+}
+
+H2O
+{
+    specie { nMoles 1; molWeight 18.015; }
+
+    elements
+    {
+        H 2;
+        O 1;
+    }
+
+    thermodynamics
+    {
+        Tlow 200;
+        Thigh 6000;
+        Tcommon 1000;
+        highCpCoeffs (2.6770389 2.9731816e-03 -7.73768889e-07 9.4433514e-11 -4.2689991e-14 -29885.894 68.8255);
+        lowCpCoeffs  (4.1986352 -2.0364017e-03 6.5203416e-06 -5.4879269e-08 1.771968e-11 -30293.726 -0.84900901);
+    }
+
+    transport
+    {
+        As 3.0e-06;
+        Ts 127.4;
+    }
+
+    equationOfState PengRobinsonGas;
+
+    dataForRealGas
+    {
+        Vc 0.05595;
+        Tc 647.1;
+        Pc 22064000;
+        omega 0.344;
+        miui 1.844;
+        kappai 0.0;
+        sigmvi 9.44;
+    }
+}
+
+O2
+{
+    specie { nMoles 1; molWeight 31.9988; }
+
+    elements
+    {
+        O 2;
+    }
+
+    thermodynamics
+    {
+        Tlow 200;
+        Thigh 6000;
+        Tcommon 1000;
+        highCpCoeffs (3.66096065 6.56365811e-04 -1.41149627e-07 2.05797935e-11 -1.29913436e-15 -1215.97718 3.41536279);
+        lowCpCoeffs  (3.78245636 -2.99673416e-03 9.84730201e-06 -9.68129509e-09 3.24372837e-12 -1063.94356 3.65767573);
+    }
+
+    transport
+    {
+        As 1.36e-06;
+        Ts 90.3;
+    }
+
+    equationOfState PengRobinsonGas;
+
+    dataForRealGas
+    {
+        Vc 0.0734;
+        Tc 154.58;
+        Pc 5043000;
+        omega 0.022;
+        miui 0.0;
+        kappai 0.0;
+        sigmvi 10.96;
+    }
+}
+
+HO2
+{
+    specie { nMoles 1; molWeight 33.0067; }
+
+    elements
+    {
+        H 1;
+        O 2;
+    }
+
+    thermodynamics
+    {
+        Tlow 200;
+        Thigh 5000;
+        Tcommon 1000;
+        highCpCoeffs (4.17228741 1.88117627e-03 -3.46277286e-07 1.94657549e-11 1.76256905e-16 31.0206839 2.95767672);
+        lowCpCoeffs  (4.30179807 -4.74912097e-03 2.11582905e-05 -2.42763914e-08 9.29225225e-12 264.018485 3.7166622);
+    }
+
+    transport
+    {
+        As 3.0e-06;
+        Ts 165.0;
+    }
+
+    equationOfState PengRobinsonGas;
+
+    dataForRealGas
+    {
+        Vc 0.098;
+        Tc 400.0;
+        Pc 8200000;
+        omega 0.2;
+        miui 0.0;
+        kappai 0.0;
+        sigmvi 12.94;
+    }
+}
+
+H2O2
+{
+    specie { nMoles 1; molWeight 34.0147; }
+
+    elements
+    {
+        H 2;
+        O 2;
+    }
+
+    thermodynamics
+    {
+        Tlow 200;
+        Thigh 6000;
+        Tcommon 1000;
+        highCpCoeffs (4.57977305 4.05326003e-03 -1.2984473e-06 1.982114e-10 -1.13968792e-14 -18007.1775 0.664970694);
+        lowCpCoeffs  (4.31515149 -8.47390622e-04 1.76404323e-05 -2.26762944e-08 9.08950158e-12 -17706.7437 3.27373319);
+    }
+
+    transport
+    {
+        As 2.0e-06;
+        Ts 980.0;
+    }
+
+    equationOfState PengRobinsonGas;
+
+    dataForRealGas
+    {
+        Vc 0.113;
+        Tc 730.1;
+        Pc 2168000;
+        omega 0.5;
+        miui 0.0;
+        kappai 0.0;
+        sigmvi 14.92;
+    }
+}
+
+N2
+{
+    specie { nMoles 1; molWeight 28.0134; }
+
+    elements
+    {
+        N 2;
+    }
+
+    thermodynamics
+    {
+        Tlow 200;
+        Thigh 6000;
+        Tcommon 1000;
+        highCpCoeffs (2.95257637 1.3969004e-03 -4.92631603e-07 7.86010195e-11 -4.60755204e-15 -923.948688 5.87188762);
+        lowCpCoeffs  (3.53100528 -1.23660988e-04 -5.02999433e-07 2.43530612e-09 -1.40881235e-12 -1046.97628 2.96747038);
+    }
+
+    transport
+    {
+        As 1.53e-06;
+        Ts 71.4;
+    }
+
+    equationOfState PengRobinsonGas;
+
+    dataForRealGas
+    {
+        Vc 0.0901;
+        Tc 126.19;
+        Pc 3395000;
+        omega 0.0372;
+        miui 0.0;
+        kappai 0.0;
+        sigmvi 11.38;
+    }
+}
+
+// ************************************************************************* //

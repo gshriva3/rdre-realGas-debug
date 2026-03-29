@@ -1,0 +1,109 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  6
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    location    "constant";
+    object      transportData;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+H2
+{
+    moleculeType    1;
+    LennardJonesParam 38;
+    CollisionDiam   2.92e-10;
+    dipoleMoment    0;
+    polarizability  7.9e-31;
+    RotationalRelaxation 280;
+}
+
+O2
+{
+    moleculeType    1;
+    LennardJonesParam 107.4;
+    CollisionDiam   3.458e-10;
+    dipoleMoment    0;
+    polarizability  1.6e-30;
+    RotationalRelaxation 3.8;
+}
+
+H2O
+{
+    moleculeType    2;
+    LennardJonesParam 572.4;
+    CollisionDiam   2.605e-10;
+    dipoleMoment    6.150922004e-30;
+    polarizability  0;
+    RotationalRelaxation 4;
+}
+
+H2O2
+{
+    moleculeType    2;
+    LennardJonesParam 107.4;
+    CollisionDiam   3.458e-10;
+    dipoleMoment    0;
+    polarizability  0;
+    RotationalRelaxation 3.8;
+}
+
+H
+{
+    moleculeType    0;
+    LennardJonesParam 145;
+    CollisionDiam   2.05e-10;
+    dipoleMoment    0;
+    polarizability  0;
+    RotationalRelaxation 0;
+}
+
+OH
+{
+    moleculeType    1;
+    LennardJonesParam 80;
+    CollisionDiam   2.75e-10;
+    dipoleMoment    0;
+    polarizability  0;
+    RotationalRelaxation 0;
+}
+
+HO2
+{
+    moleculeType    2;
+    LennardJonesParam 107.4;
+    CollisionDiam   3.458e-10;
+    dipoleMoment    0;
+    polarizability  0;
+    RotationalRelaxation 1;
+}
+
+O
+{
+    moleculeType    0;
+    LennardJonesParam 80;
+    CollisionDiam   2.75e-10;
+    dipoleMoment    0;
+    polarizability  0;
+    RotationalRelaxation 0;
+}
+
+N2
+{
+    moleculeType    1;
+    LennardJonesParam 97.53;
+    CollisionDiam   3.621e-10;
+    dipoleMoment    0;
+    polarizability  1.76e-30;
+    RotationalRelaxation 4;
+}
+
+
+// ************************************************************************* //
